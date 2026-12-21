@@ -1,5 +1,11 @@
 [Welcome to the git-hours wiki!](https://github.com/aibolem/git-hours/wiki/Home/)
 
+https://github.com/marketplace/actions/git-hours
+
+
+https://github.com/aibolem/git-hours/releases/tag/v1.5.0
+
+
 
 [![Status badge](https://github.com/kimmobrunfeldt/git-hours/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/kimmobrunfeldt/git-hours/actions?query=branch%3Amaster)
 
