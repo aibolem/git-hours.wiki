@@ -1,5 +1,7 @@
 [Welcome to the git-hours wiki!](https://github.com/aibolem/git-hours/wiki/Home/)
 
+lokalt: C:\Users\B8\AppData\Roaming\npm\node_modules\git-hours
+
 https://github.com/marketplace/actions/git-hours
 
 
